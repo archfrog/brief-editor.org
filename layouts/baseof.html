@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ .Title }}</title>
-<meta name="description" content="{{ site.Params.description }}">
+<meta name="description" content="{{ site.Params.description | markdownify | plainify | htmlUnescape }}">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="{{ .Permalink }}">
 <link rel="icon" href="{{ "icon.svg" | relURL }}" type="image/svg+xml">
@@ -13,7 +13,7 @@
 {{ end }}{{ end -}}
 <meta property="og:type" content="website">
 <meta property="og:title" content="{{ .Title }}">
-<meta property="og:description" content="{{ site.Params.description }}">
+<meta property="og:description" content="{{ site.Params.description | markdownify | plainify | htmlUnescape }}">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta name="twitter:card" content="summary_large_image">
 {{ with resources.Get "css/site.css" | minify | fingerprint -}}

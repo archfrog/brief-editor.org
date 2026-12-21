@@ -27,7 +27,7 @@ main > section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
 .hero { display: flow-root; background: var(--blue); color: #fff; padding-top: clamp(1.75rem, 4vw, 3rem); }
 .name { font: 700 1.25rem/1 var(--mono); color: var(--sky); }
 h1 { font-size: clamp(2.1rem, 1.2rem + 4.2vw, 4.25rem); max-width: 14em; margin-top: clamp(2rem, 6vw, 4.5rem); }
-.lead { font-size: clamp(1.1rem, 1rem + .5vw, 1.35rem); line-height: 1.5; max-width: 35em; margin-top: 1.25rem; color: #dfe4ff; }
+.lead { font-size: clamp(1.1rem, 1rem + .5vw, 1.35rem); line-height: 1.5; margin-top: 1.25rem; color: #dfe4ff; }
 .actions { display: flex; flex-wrap: wrap; gap: .85rem; margin-top: 2rem; }
 .button { background: var(--sky); color: var(--navy); border: 2px solid var(--sky); padding: .7rem 1.3rem; font-weight: 650; text-decoration: none; }
 .button:hover { background: #fff; border-color: #fff; }

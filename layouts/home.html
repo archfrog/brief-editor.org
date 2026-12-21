@@ -3,7 +3,7 @@
 <div class="wrap">
 <p class="name">Blite</p>
 <h1>The editor your fingers remember</h1>
-<p class="lead">{{ site.Params.description }}</p>
+<p class="lead">{{ site.Params.description | markdownify }}</p>
 <p class="actions"><a class="button" href="{{ site.Params.download }}">Download Blite {{ site.Params.version }}</a><a class="button quiet" href="{{ site.Params.repository }}">Source on GitHub</a></p>
 <p class="facts">Linux and Windows, x64 and ARM64. One program of about 600 KB.</p>
 {{ partial "shot.html" (dict "image" "hero" "alt" "Blite with two C files side by side in BRIEF's blue, the current window with a double border" "sizes" "(min-width: 1200px) 1120px, (min-width: 601px) 94vw, 180vw" "eager" true) }}
