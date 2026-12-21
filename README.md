@@ -24,5 +24,12 @@ The website of [Blite](https://github.com/archfrog/Blite), made with [Hugo](http
         source ~/Projects/Blite/.venv/bin/activate
         tools/screenshots.py
 
-3. With `hugo server` running, `tools/look.py http://localhost:1313/ FOLDER` takes pictures of the page for desktop, dark mode, tablet
-   and phone.
+3. With `hugo server` running, `tools/look.py http://localhost:1313/ FOLDER` takes pictures of the page for desktop, dark mode,
+   tablet and phone.
+
+## Publishing
+
+`.github/workflows/pages.yml` builds the site and publishes it on GitHub Pages on every push to `main`. The repository's settings
+need this once, under Pages: "GitHub Actions" as the source, `brief-editor.org` as the custom domain, and "Enforce HTTPS" when
+GitHub has made the certificate. To use a newer Hugo, change both `HUGO_VERSION` and `HUGO_SHA256` in the workflow; the checksum is
+in the `checksums.txt` file of Hugo's release.
