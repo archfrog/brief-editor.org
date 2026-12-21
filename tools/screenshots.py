@@ -62,8 +62,11 @@ def page_of(screen, cursor=True):
                 begin * CELL_WIDTH, y * CELL_HEIGHT, (x - begin) * CELL_WIDTH, first[0], first[1],
                 'font-weight:bold;' if first[2] else '', 'text-decoration:underline;' if first[3] else '', html.escape(text)))
     if cursor:
-        parts.append('<i style="left:%dpx;top:%dpx;width:%dpx;height:4px;background:#fff"></i>' % (
-            screen.cursor.x * CELL_WIDTH, screen.cursor.y * CELL_HEIGHT + CELL_HEIGHT - 4, CELL_WIDTH))
+        background = screen.buffer[screen.cursor.y][screen.cursor.x].bg
+        background = BASIC.get(background, '000000' if background == 'default' else background)
+        is_light = sum(int(background[i:i + 2], 16) for i in (0, 2, 4)) > 3 * 128
+        parts.append('<i style="left:%dpx;top:%dpx;width:%dpx;height:4px;background:#%s"></i>' % (
+            screen.cursor.x * CELL_WIDTH, screen.cursor.y * CELL_HEIGHT + CELL_HEIGHT - 4, CELL_WIDTH, '000' if is_light else 'fff'))
     return ('<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#000}i{position:absolute;height:%dpx;'
             'white-space:pre;font:%s;overflow:hidden;font-variant-ligatures:none}</style>%s' % (CELL_HEIGHT, FONT, ''.join(parts)))
 
