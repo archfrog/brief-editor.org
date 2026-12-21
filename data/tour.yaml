@@ -1,0 +1,12 @@
+- title: "Columns are blocks, too"
+  text: "Alt+C marks a rectangle. Copy it, cut it, paste it back as columns, or sort the lines by what is in it. The cursor goes anywhere, also past the end of a line, just as in BRIEF."
+  image: columns
+  alt: "A table of planets in Blite, with the column of diameters marked as a block"
+- title: "Jump to any routine"
+  text: "Ctrl+G lists the functions and methods in the file, in the colors of the language. Press Enter to go to one."
+  image: routines
+  alt: "The list of routines in a C file, one of them selected"
+- title: "Find files with the arrow keys"
+  text: "Press Tab when Blite asks for a file name, and walk through your folders with the four arrow keys. Type a few letters to shorten the list."
+  image: navigator
+  alt: "The file navigator in Blite, showing the folders of a project"

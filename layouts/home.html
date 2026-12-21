@@ -1,0 +1,60 @@
+{{ define "main" }}
+<header class="hero">
+<div class="wrap">
+<p class="name">Blite</p>
+<h1>The editor your fingers remember</h1>
+<p class="lead">{{ site.Params.description }}</p>
+<p class="actions"><a class="button" href="{{ site.Params.download }}">Download Blite {{ site.Params.version }}</a><a class="button quiet" href="{{ site.Params.repository }}">Source on GitHub</a></p>
+<p class="facts">Linux and Windows, x64 and ARM64. One program of about 600 KB.</p>
+{{ partial "shot.html" (dict "image" "hero" "alt" "Blite with two C files side by side in BRIEF's blue, the current window with a double border" "sizes" "(min-width: 1200px) 1120px, (min-width: 601px) 94vw, 180vw" "eager" true) }}
+</div>
+</header>
+<main>
+<section class="wrap keys">
+<div>
+<h2>Same keys, same places</h2>
+<p>If you used BRIEF, sit down and type. The keymap is that of BRIEF 3.1, with the keypad for copy, cut, paste and undo, ten bookmarks, tiled windows, and a cursor that goes where you send it.</p>
+<p>If you never did, press Alt+H for the whole list.</p>
+</div>
+<div class="window">
+<h3>Keys</h3>
+<dl>{{ range hugo.Data.keys }}<div><dt>{{ .key }}</dt><dd>{{ .does }}</dd></div>{{ end }}</dl>
+</div>
+</section>
+<section class="tour">
+{{ range hugo.Data.tour }}
+<div class="wrap stop">
+<div><h2>{{ .title }}</h2><p>{{ .text }}</p></div>
+{{ partial "shot.html" (dict "image" .image "alt" .alt "sizes" "(min-width: 1200px) 660px, (min-width: 860px) 58vw, 92vw") }}
+</div>
+{{ end }}
+</section>
+<section class="wrap">
+<h2>What has happened since 1992</h2>
+<ul class="since">{{ range hugo.Data.since }}<li><h3>{{ .title }}</h3><p>{{ .text }}</p></li>{{ end }}</ul>
+</section>
+<section class="wrap">
+<h2>Blue, or not</h2>
+<p class="intro">Blite starts in BRIEF's blue. Press F10 and type <code>theme dark</code> for something else.</p>
+<div class="themes">{{ range $name, $about := dict "brief" "as you remember it" "dark" "light gray on black" "light" "black on white" "mono" "your terminal's own colors" }}
+<figure>{{ partial "shot.html" (dict "image" (printf "theme-%s" $name) "alt" (printf "C code in Blite's %s theme" $name) "sizes" "(min-width: 1200px) 548px, (min-width: 700px) 46vw, 92vw") }}<figcaption><code>{{ $name }}</code> {{ $about }}</figcaption></figure>{{ end }}
+</div>
+</section>
+<section class="wrap" id="install">
+<h2>Install it</h2>
+<p class="intro">Everything is on the <a href="{{ site.Params.download }}">releases page</a>. Then type <code>blite</code> and a file name.</p>
+<ul class="install">{{ range hugo.Data.install }}<li><h3>{{ .system }}</h3><p>{{ .steps }}</p>{{ with .command }}<pre tabindex="0"><code>{{ . }}</code></pre>{{ end }}</li>{{ end }}</ul>
+</section>
+<section class="wrap story">
+<div>
+<h2>Who made this?</h2>
+{{ .Content }}
+</div>
+<aside>
+<h2>What it doesn't do</h2>
+<p>There is no macro language, on purpose. Blite also has no mouse support, no word wrap, no printing, and doesn't run your compiler.</p>
+<p>The <a href="{{ site.Params.repository }}#readme">README</a> has the complete list of what works like BRIEF and what doesn't.</p>
+</aside>
+</section>
+</main>
+{{ end }}

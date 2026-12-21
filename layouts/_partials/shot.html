@@ -1,0 +1,5 @@
+{{- /* A screenshot in two sizes, as WebP. Takes image (its name in assets/img), alt, sizes and, for the first one, eager. */ -}}
+{{- $image := resources.Get (printf "img/%s.png" .image) -}}
+{{- $large := $image.Process "webp lossless" -}}
+{{- $small := $image.Process (printf "resize %dx webp q90 text" (div $image.Width 2)) -}}
+<img src="{{ $large.RelPermalink }}" srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $large.RelPermalink }} {{ $large.Width }}w" sizes="{{ .sizes }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ .alt }}"{{ if .eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }}>

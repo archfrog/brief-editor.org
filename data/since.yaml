@@ -1,0 +1,6 @@
+- {title: "More than 120 languages in color", text: "Built in, from Ada to Zig, with GNU nano's syntax files among them. You can add your own."}
+- {title: "Unicode", text: "UTF-8 throughout, with double-width and combining characters. Line endings stay as they were."}
+- {title: "Projects that remember", text: "Come back to the same buffers, windows and bookmarks, with settings for each project."}
+- {title: "Your work survives", text: "If the terminal is closed with unsaved changes, Blite offers them back the next time."}
+- {title: "One clipboard", text: "What you copy in Blite can be pasted in other programs, and the other way around."}
+- {title: "Aware of other programs", text: "When another program changes a file you have open, Blite loads it again, or asks if you have changed it too."}

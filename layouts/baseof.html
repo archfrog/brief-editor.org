@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ .Title }}</title>
+<meta name="description" content="{{ site.Params.description }}">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="{{ .Permalink }}">
+<link rel="icon" href="{{ "icon.svg" | relURL }}" type="image/svg+xml">
+{{ with resources.Get "img/hero.png" }}{{ with .Process "fill 1200x630 TopLeft png" -}}
+<meta property="og:image" content="{{ .Permalink }}">
+{{ end }}{{ end -}}
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:description" content="{{ site.Params.description }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta name="twitter:card" content="summary_large_image">
+{{ with resources.Get "css/site.css" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+{{ end -}}
+</head>
+<body>
+{{ block "main" . }}{{ end }}
+<footer>
+<div class="legal wrap">
+<p>Blite is an independent project. It is not affiliated with, or endorsed by, the makers or owners of BRIEF, and contains none of its code. Product names belong to their owners.</p>
+</div>
+<div class="status"><div class="wrap"><nav aria-label="Links"><a href="{{ site.Params.repository }}">GitHub</a><a href="{{ site.Params.repository }}/issues">Report a problem</a><a href="{{ site.Params.repository }}/blob/main/CHANGELOG.md">Changes</a></nav><span aria-hidden="true">HTML&nbsp; UTF-8&nbsp; LF&nbsp; RO&nbsp; Line: 1&nbsp; Char: 1</span></div></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,5 @@
+- {system: "Windows 10 and 11", steps: "Unpack the .zip file and copy blite.exe to a folder in your PATH."}
+- {system: "Debian, Ubuntu, Linux Mint", steps: "Download the .deb file, then:", command: "sudo apt install ./blite_*.deb"}
+- {system: "Fedora", steps: "Download the .rpm file, then:", command: "sudo dnf install ./blite-*.rpm"}
+- {system: "Arch, CachyOS, Manjaro", steps: "From the AUR:", command: "yay -S blite-bin"}
+- {system: "Other Linux systems", steps: "Unpack the .tar.gz file and copy blite to a folder in your PATH."}

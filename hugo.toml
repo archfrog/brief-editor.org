@@ -1,0 +1,11 @@
+baseURL = "https://brief-editor.org/"
+locale = "en-us"
+title = "Blite"
+disableKinds = ["taxonomy", "term", "RSS", "section"]
+enableRobotsTXT = true
+
+[params]
+  version = "2.1.0"
+  description = "Blite is a small, free console editor for Linux and Windows with the keys and the feel of BRIEF 3.1, the DOS programmer's editor."
+  repository = "https://github.com/archfrog/Blite"
+  download = "https://github.com/archfrog/Blite/releases/latest"
