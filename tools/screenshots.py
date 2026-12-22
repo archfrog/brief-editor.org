@@ -75,7 +75,7 @@ def hero(work):
     e = start(work, ['src/editing/word_stops.c', 'src/editing/word_stops.h'], 120, 34)
     e.send('f3', 'right', alt('n'))
     e.send('f1', 'left')
-    e.send(*['down'] * 26, *['right'] * 4)
+    e.send(*['down'] * 28, *['right'] * 4)
     return e, True
 
 
@@ -99,6 +99,12 @@ def routines(work):
     return e, False
 
 
+def help_menu(work):
+    e = start(work, ['src/editing/word_stops.c'], 90, 24)
+    e.send(alt('h'))
+    return e, False
+
+
 def theme(name):
     def take(work):
         e = start(work, ['--theme', name, 'src/editing/word_stops.c'], 72, 18)
@@ -107,7 +113,7 @@ def theme(name):
     return take
 
 
-SHOTS = {'hero': hero, 'navigator': navigator, 'columns': columns, 'routines': routines}
+SHOTS = {'hero': hero, 'navigator': navigator, 'columns': columns, 'routines': routines, 'help': help_menu}
 SHOTS.update({'theme-' + name: theme(name) for name in ('brief', 'dark', 'light', 'mono')})
 
 COLUMNS_TEXT = """\

@@ -3,10 +3,12 @@
 - {key: "Alt+L", does: "Mark lines"}
 - {key: "Keypad + and −", does: "Copy and cut"}
 - {key: "Ins", does: "Paste"}
-- {key: "Alt+U or keypad *", does: "Undo"}
+- {key: "Alt+U or keypad *", does: "Undo, cursor moves too"}
 - {key: "F5 and F6", does: "Search and translate"}
 - {key: "Alt+G", does: "Go to a line"}
+- {key: "Alt+← and Alt+→", does: "Go to the matching bracket"}
 - {key: "Alt+E", does: "Edit a file"}
 - {key: "Alt+B", does: "List the buffers"}
 - {key: "F3 and an arrow", does: "Split the window"}
 - {key: "F7 and F8", does: "Record and play back keystrokes"}
+- {key: "Alt+H", does: "Help"}

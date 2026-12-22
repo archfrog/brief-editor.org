@@ -10,3 +10,7 @@
   text: "Press Tab when Blite asks for a file name, and walk through your folders with the four arrow keys. Type a few letters to shorten the list."
   image: navigator
   alt: "The file navigator in Blite, showing the folders of a project"
+- title: "The manual is inside"
+  text: "Alt+H opens the help, with menus and pages as in BRIEF, and links to follow. Choose \"Key-specific help\" and press a key to read what it does."
+  image: help
+  alt: "The help menu in Blite, with topics from the quick reference to settings and sessions"

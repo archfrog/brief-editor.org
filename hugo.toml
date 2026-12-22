@@ -5,8 +5,9 @@ disableKinds = ["taxonomy", "term", "RSS", "section"]
 enableRobotsTXT = true
 
 [params]
-  version = "2.1.0"
+  version = "2.2.0"
   # Markdown on the page, plain text for search engines.
   description = "Blite is a small, **free** console editor for Linux and Windows with the keys and the feel of BRIEF 3.1, the DOS programmer's editor."
   repository = "https://github.com/archfrog/Blite"
+  manual = "https://github.com/archfrog/Blite/blob/main/manual/README.md"
   download = "https://github.com/archfrog/Blite/releases/latest"
