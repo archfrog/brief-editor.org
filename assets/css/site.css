@@ -60,8 +60,9 @@ h1 { font-size: clamp(2.1rem, 1.2rem + 4.2vw, 4.25rem); max-width: 14em; margin-
 figcaption { margin-top: .6rem; color: var(--soft); }
 figcaption code { color: var(--ink); font-weight: 700; margin-right: .5em; }
 #install { border-top: 1px solid var(--line); }
-.install pre { background: var(--navy); color: #fff; padding: .65rem .85rem; margin-top: .6rem; overflow-x: auto; }
+.install pre { background: var(--navy); color: #fff; padding: .65rem .85rem; margin-top: .6rem; white-space: pre-wrap; }
 .install pre code { user-select: all; }
+.install pre span { white-space: nowrap; } /* A command breaks between its words, not inside an option. */
 .story { display: grid; gap: 3rem; border-top: 1px solid var(--line); }
 
 .legal { padding-block: 2rem; color: var(--soft); font-size: .9rem; }

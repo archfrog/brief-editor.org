@@ -44,7 +44,7 @@
 <section class="wrap" id="install">
 <h2>Install it</h2>
 <p class="intro">Everything is on the <a href="{{ site.Params.download }}">releases page</a>. Then type <code>blite</code> and a file name.</p>
-<ul class="install">{{ range hugo.Data.install }}<li><h3>{{ .system }}</h3><p>{{ .steps }}</p>{{ with .command }}<pre tabindex="0"><code>{{ . }}</code></pre>{{ end }}</li>{{ end }}</ul>
+<ul class="install">{{ range hugo.Data.install }}<li><h3>{{ .system }}</h3><p>{{ .steps }}</p>{{ with .command }}<pre tabindex="0"><code>{{ range $i, $word := split . " " }}{{ if $i }} {{ end }}<span>{{ $word }}</span>{{ end }}</code></pre>{{ end }}</li>{{ end }}</ul>
 </section>
 <section class="wrap story">
 <div>
